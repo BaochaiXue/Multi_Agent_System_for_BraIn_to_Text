@@ -1,5 +1,12 @@
 ## MAS-BIT: A Multi-Agent System for End-to-End BraIn-to-Text Decoding
 
+[Xinjie Zhang](https://baochaixue.github.io/)<sup>1,\*</sup>, [Linyang He](https://linyanghe.github.io/)<sup>1,\*,†</sup>,
+[Yizi Zhang](https://yzhang511.github.io/)<sup>2</sup>, Yuesheng Ma<sup>1</sup>,
+[Nima Mesgarani](https://nima.ee.columbia.edu/)<sup>1</sup>
+
+<sup>1</sup>Columbia University, <sup>2</sup>Stanford University<br>
+<sup>\*</sup>Equal contribution, <sup>†</sup>Project lead
+
 **Paper:** [arXiv:2611.29457](https://arxiv.org/pdf/2611.29457)
 
 **MAS-BIT** decodes sentences from intracortical neural activity with three language agents that share one frozen audio-LLM
@@ -12,6 +19,7 @@ an n-gram model or an external language-model reranker.
 - [Training](#training)
 - [Inference with released weights](#inference-with-released-weights)
 - [Code structure](#code-structure)
+- [Citation](#citation)
 
 ## Setup
 
@@ -165,3 +173,16 @@ eval.py                  validation scoring and holdout decoding
 ## Acknowledgements
 
 The neural encoder and the data pipeline build on [BIT](https://github.com/yzhang511/bit).
+
+## Citation
+
+Please cite our paper if you use this code or the released weights:
+
+```bibtex
+@article{zhang2026mas,
+  title={MAS-BIT: A Multi-Agent System for End-to-End BraIn-to-Text Decoding},
+  author={Zhang, Xinjie and He, Linyang and Zhang, Yizi and Ma, Yuesheng and Mesgarani, Nima},
+  journal={arXiv preprint arXiv:2611.29457},
+  year={2026}
+}
+```
